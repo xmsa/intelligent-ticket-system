@@ -1,0 +1,288 @@
+
+# ==========================================
+# Python
+# ==========================================
+
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+
+# Virtual Environments
+.venv/
+venv/
+env/
+ENV/
+virtualenv/
+.python_env/
+
+# Python Packaging
+.eggs/
+.installed.cfg
+MANIFEST
+pip-log.txt
+pip-delete-this-directory.txt
+
+# ==========================================
+# IDEs & Editors
+# ==========================================
+
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.pydevproject
+.spyproject/
+.ropeproject/
+.history/
+
+# ==========================================
+# Operating System
+# ==========================================
+
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# ==========================================
+# Environment Variables & Secrets
+# ==========================================
+
+.env
+.env.*
+!.env.example
+!.env.template
+*.pem
+*.key
+*.crt
+*.p12
+secrets/
+credentials/
+service-account*.json
+
+# ==========================================
+# Jupyter Notebook
+# ==========================================
+
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+jupyter_runtime/
+*.nbconvert.ipynb
+
+# ==========================================
+# Data Science & Datasets
+# ==========================================
+
+data/
+datasets/
+raw_data/
+processed_data/
+interim_data/
+external_data/
+sample_data/
+*.csv
+*.tsv
+*.parquet
+*.feather
+*.arrow
+*.orc
+*.avro
+*.h5
+*.hdf5
+*.pkl
+*.pickle
+*.npy
+*.npz
+*.mat
+*.rds
+*.sas7bdat
+*.dta
+*.db
+*.sqlite
+*.sqlite3
+
+# ==========================================
+# Machine Learning & Deep Learning
+# ==========================================
+
+models/
+checkpoints/
+weights/
+pretrained_models/
+saved_models/
+*.pt
+*.pth
+*.ckpt
+*.h5
+*.keras
+*.onnx
+*.pb
+*.tflite
+*.safetensors
+*.model
+*.joblib
+*.pkl
+
+# ==========================================
+# ML Experiment Tracking
+# ==========================================
+
+mlruns/
+mlartifacts/
+wandb/
+neptune/
+comet/
+.tensorboard/
+lightning_logs/
+runs/
+ray_results/
+optuna.db
+*.log
+
+# ==========================================
+# Data Engineering & Big Data
+# ==========================================
+
+spark-warehouse/
+metastore_db/
+derby.log
+hive/
+hadoop/
+dask-worker-space/
+airflow/logs/
+airflow/airflow.db
+logs/
+tmp/
+temp/
+staging/
+checkpoints/
+
+# ==========================================
+# Workflow Orchestration
+# ==========================================
+
+.prefect/
+.dagster/
+.airflow/
+kestra-data/
+
+# ==========================================
+# Cloud & Infrastructure
+# ==========================================
+
+.terraform/
+*.tfstate
+*.tfstate.*
+terraform.tfvars
+.terraform.lock.hcl
+.aws/
+.gcloud/
+.azure/
+
+# ==========================================
+# Docker & Containers
+# ==========================================
+
+.docker/
+docker-data/
+
+# ==========================================
+# Testing & Coverage
+# ==========================================
+
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+coverage.xml
+nosetests.xml
+test-results/
+junit.xml
+.mypy_cache/
+.dmypy.json
+.pyre/
+.ruff_cache/
+.hypothesis/
+
+# ==========================================
+# Profiling & Performance
+# ==========================================
+
+.prof
+.profile
+*.prof
+*.lprof
+.profiler/
+.cache/
+.pyinstrument/
+
+# ==========================================
+# Documentation
+# ==========================================
+
+docs/_build/
+site/
+.sphinx-build/
+
+# ==========================================
+# Logs & Temporary Files
+# ==========================================
+
+*.log
+*.out
+*.err
+*.tmp
+*.bak
+*.orig
+*.rej
+*.swp
+*.swo
+
+# ==========================================
+# Node.js (Frontend / Dashboard)
+# ==========================================
+
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+dist/
+.next/
+.nuxt/
+.parcel-cache/
+
+# ==========================================
+# Database & Data Warehouses
+# ==========================================
+
+*.dump
+*.sql.gz
+*.bak
+*.wal
+*.journal
+
+# ==========================================
+# OS / Misc
+# ==========================================
+
+.cache/
+.local/
+.Trash-*
+*.DS_Store
+

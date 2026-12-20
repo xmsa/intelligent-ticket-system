@@ -1,0 +1,14 @@
+[project]
+name = "intelligent-ticket-system"
+version = "0.1.0"
+description = "An intelligent ticket management system powered by AI."
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = []
+
+[project.scripts]
+intelligent-ticket-system = "intelligent_ticket_system:main"
+
+[build-system]
+requires = ["uv_build>=0.12.5,<0.13.0"]
+build-backend = "uv_build"
